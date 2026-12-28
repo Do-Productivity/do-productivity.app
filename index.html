@@ -86,6 +86,19 @@
   @media (max-width:760px) { .ex { grid-template-columns:1fr; } .ex .ph { width:250px; order:-1; }
     .tabs { grid-template-columns:1fr 1fr; gap:8px; } .tabs button:last-child { grid-column:1/-1; } .tabs button { align-self:stretch; display:flex; flex-direction:column; justify-content:flex-start; padding:10px 14px 12px; border-color:var(--rule); border-top-color:var(--rule); } .tabs b { font-size:17px; } .tabs span { font-size:14.5px; } }
 
+  .wid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:22px; align-items:stretch; }
+  .wid img { width:100%; }
+  .wmid { display:flex; flex-direction:column; justify-content:space-between; }
+  .ws { display:grid; grid-template-columns:1fr 1fr; gap:4px; }
+  .wid + .lead { margin-top:18px; }
+  .dots { display:flex; flex-wrap:wrap; justify-content:center; margin-top:4px; }
+  .dots button { all:unset; box-sizing:border-box; cursor:pointer; width:44px; height:44px; display:grid; place-items:center; }
+  .dots button::before { content:""; width:24px; height:24px; border-radius:50%; background:var(--k); }
+  .dots button[aria-pressed=true]::before { box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--k); }
+  .dots button:focus-visible { outline:3px solid var(--blue); outline-offset:-2px; border-radius:12px; }
+  @media (max-width:389px) { .dots { max-width:176px; margin-inline:auto; } }
+  @media (max-width:760px) { .wid { grid-template-columns:1fr; max-width:360px; margin-inline:auto; gap:2px; } .wt,.wm { display:none; } }
+
   .two { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
   .two .c { display:flex; flex-direction:column; gap:14px; }
   .two .pic { border-radius:12px; overflow:hidden; border:1px solid var(--rule); aspect-ratio:951/600; background:#efe9db; }
@@ -126,7 +139,7 @@
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="qr" viewBox="0 0 31 31"><rect width="31" height="31" fill="#fff"/><path d="M1 1h7v1h-7zM9 1h3v1h-3zM16 1h5v1h-5zM23 1h7v1h-7zM1 2h1v1h-1zM7 2h1v1h-1zM9 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM15 2h2v1h-2zM19 2h1v1h-1zM23 2h1v1h-1zM29 2h1v1h-1zM1 3h1v1h-1zM3 3h3v1h-3zM7 3h1v1h-1zM11 3h6v1h-6zM19 3h3v1h-3zM23 3h1v1h-1zM25 3h3v1h-3zM29 3h1v1h-1zM1 4h1v1h-1zM3 4h3v1h-3zM7 4h1v1h-1zM9 4h1v1h-1zM12 4h2v1h-2zM18 4h1v1h-1zM20 4h1v1h-1zM23 4h1v1h-1zM25 4h3v1h-3zM29 4h1v1h-1zM1 5h1v1h-1zM3 5h3v1h-3zM7 5h1v1h-1zM12 5h3v1h-3zM18 5h1v1h-1zM20 5h1v1h-1zM23 5h1v1h-1zM25 5h3v1h-3zM29 5h1v1h-1zM1 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM12 6h2v1h-2zM15 6h1v1h-1zM20 6h2v1h-2zM23 6h1v1h-1zM29 6h1v1h-1zM1 7h7v1h-7zM9 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h7v1h-7zM9 8h1v1h-1zM12 8h1v1h-1zM14 8h3v1h-3zM18 8h3v1h-3zM1 9h1v1h-1zM3 9h2v1h-2zM6 9h3v1h-3zM12 9h1v1h-1zM14 9h2v1h-2zM17 9h3v1h-3zM23 9h1v1h-1zM26 9h1v1h-1zM28 9h2v1h-2zM2 10h1v1h-1zM5 10h1v1h-1zM8 10h4v1h-4zM17 10h1v1h-1zM20 10h4v1h-4zM25 10h1v1h-1zM29 10h1v1h-1zM4 11h2v1h-2zM7 11h2v1h-2zM13 11h1v1h-1zM15 11h4v1h-4zM22 11h2v1h-2zM25 11h1v1h-1zM27 11h2v1h-2zM1 12h1v1h-1zM3 12h3v1h-3zM8 12h3v1h-3zM14 12h2v1h-2zM17 12h1v1h-1zM29 12h1v1h-1zM1 13h4v1h-4zM6 13h6v1h-6zM13 13h1v1h-1zM16 13h3v1h-3zM24 13h1v1h-1zM26 13h2v1h-2zM1 14h3v1h-3zM8 14h1v1h-1zM10 14h2v1h-2zM14 14h1v1h-1zM18 14h3v1h-3zM23 14h1v1h-1zM27 14h3v1h-3zM3 15h1v1h-1zM5 15h1v1h-1zM7 15h1v1h-1zM13 15h1v1h-1zM15 15h3v1h-3zM20 15h1v1h-1zM23 15h1v1h-1zM27 15h3v1h-3zM1 16h3v1h-3zM6 16h1v1h-1zM10 16h1v1h-1zM12 16h1v1h-1zM14 16h1v1h-1zM19 16h3v1h-3zM25 16h1v1h-1zM28 16h1v1h-1zM4 17h2v1h-2zM7 17h1v1h-1zM9 17h5v1h-5zM17 17h1v1h-1zM20 17h3v1h-3zM25 17h2v1h-2zM28 17h1v1h-1zM2 18h2v1h-2zM5 18h2v1h-2zM8 18h1v1h-1zM12 18h3v1h-3zM16 18h1v1h-1zM18 18h1v1h-1zM22 18h1v1h-1zM24 18h1v1h-1zM26 18h3v1h-3zM1 19h1v1h-1zM3 19h2v1h-2zM7 19h2v1h-2zM10 19h4v1h-4zM16 19h3v1h-3zM21 19h2v1h-2zM25 19h1v1h-1zM27 19h1v1h-1zM3 20h2v1h-2zM8 20h1v1h-1zM11 20h1v1h-1zM13 20h1v1h-1zM16 20h1v1h-1zM18 20h2v1h-2zM24 20h1v1h-1zM27 20h1v1h-1zM2 21h1v1h-1zM4 21h2v1h-2zM7 21h2v1h-2zM12 21h1v1h-1zM14 21h1v1h-1zM16 21h12v1h-12zM9 22h3v1h-3zM13 22h3v1h-3zM18 22h2v1h-2zM21 22h1v1h-1zM25 22h5v1h-5zM1 23h7v1h-7zM9 23h2v1h-2zM12 23h3v1h-3zM16 23h1v1h-1zM18 23h1v1h-1zM20 23h2v1h-2zM23 23h1v1h-1zM25 23h2v1h-2zM28 23h1v1h-1zM1 24h1v1h-1zM7 24h1v1h-1zM9 24h2v1h-2zM12 24h2v1h-2zM16 24h2v1h-2zM19 24h1v1h-1zM21 24h1v1h-1zM25 24h2v1h-2zM28 24h2v1h-2zM1 25h1v1h-1zM3 25h3v1h-3zM7 25h1v1h-1zM10 25h4v1h-4zM15 25h1v1h-1zM18 25h1v1h-1zM21 25h5v1h-5zM27 25h1v1h-1zM29 25h1v1h-1zM1 26h1v1h-1zM3 26h3v1h-3zM7 26h1v1h-1zM9 26h1v1h-1zM12 26h5v1h-5zM18 26h1v1h-1zM21 26h2v1h-2zM25 26h2v1h-2zM28 26h1v1h-1zM1 27h1v1h-1zM3 27h3v1h-3zM7 27h1v1h-1zM9 27h2v1h-2zM15 27h1v1h-1zM17 27h1v1h-1zM19 27h1v1h-1zM21 27h2v1h-2zM24 27h1v1h-1zM27 27h1v1h-1zM29 27h1v1h-1zM1 28h1v1h-1zM7 28h1v1h-1zM10 28h1v1h-1zM12 28h2v1h-2zM15 28h2v1h-2zM19 28h1v1h-1zM21 28h2v1h-2zM24 28h3v1h-3zM28 28h1v1h-1zM1 29h7v1h-7zM9 29h1v1h-1zM11 29h1v1h-1zM14 29h1v1h-1zM17 29h2v1h-2zM20 29h2v1h-2zM24 29h1v1h-1zM28 29h1v1h-1z" fill="#2b2620"/></symbol></svg>
 <header class="bar"><div class="w">
   <a href="./" aria-label="Do. home"><img src="apple-touch-icon.png" width="36" height="36" alt=""></a>
-  <nav aria-label="Main"><a class="x" href="#features">Features</a><a class="x" href="#examples">Examples</a><a href="#prices">Prices</a><a class="btn" href="https://apps.apple.com/app/apple-store/id6834582863?pt=117134584&amp;ct=website&amp;mt=8">Get Do.</a></nav>
+  <nav aria-label="Main"><a class="x" href="#features">Features</a><a class="x" href="#examples">Examples</a><a class="x" href="#widgets">Widgets</a><a href="#prices">Prices</a><a class="btn" href="https://apps.apple.com/app/apple-store/id6834582863?pt=117134584&amp;ct=website&amp;mt=8">Get Do.</a></nav>
 </div></header>
 <main>
 
@@ -174,6 +187,21 @@
   </div>
 </div></section>
 
+<section id="widgets" class="mid"><div class="w">
+  <h2>Your day, without opening the app<i class="d">.</i></h2>
+  <p class="sub">Widgets for your home screen and lock screen. Tick a task off or tap a day, right there. New in version 1.10, coming soon.</p>
+  <div class="wid">
+    <img src="media/w-day.webp" width="768" height="804" loading="lazy" alt="The day widget: the week on top, then meetings and tasks in order, from a design review with Sam at 11:30 to milk, eggs and bread at 18:00.">
+    <div class="wmid">
+      <img class="wt" src="media/w-todo.webp" width="768" height="380" loading="lazy" alt="The to-do widget: four tasks with their times.">
+      <div class="ws"><img id="wc" src="media/w-clean-green.webp" width="380" height="380" loading="lazy" alt="A small widget in clean white with a coloured edge."><img id="wf" src="media/w-full-green.webp" width="380" height="380" loading="lazy" alt="The same small widget in full colour."></div>
+    </div>
+    <img class="wm" src="media/w-month-blue.webp" width="768" height="804" loading="lazy" alt="The month widget in blue: December, with the meetings and tasks of the chosen day under it.">
+  </div>
+  <p class="lead" id="wl">Clean white or full colour. Pick yours</p>
+  <div class="dots" role="group" aria-labelledby="wl"><button type="button" aria-pressed="false" aria-label="Red" style="--k:#c8553d" data-clean="media/w-clean-red.webp" data-full="media/w-full-red.webp"></button><button type="button" aria-pressed="false" aria-label="Blue" style="--k:#3f749c" data-clean="media/w-clean-blue.webp" data-full="media/w-full-blue.webp"></button><button type="button" aria-pressed="true" aria-label="Green" style="--k:#4a7f55" data-clean="media/w-clean-green.webp" data-full="media/w-full-green.webp"></button><button type="button" aria-pressed="false" aria-label="Purple" style="--k:#7a5a9e" data-clean="media/w-clean-purple.webp" data-full="media/w-full-purple.webp"></button><button type="button" aria-pressed="false" aria-label="Teal" style="--k:#2f8078" data-clean="media/w-clean-teal.webp" data-full="media/w-full-teal.webp"></button><button type="button" aria-pressed="false" aria-label="Rose" style="--k:#b04a68" data-clean="media/w-clean-rose.webp" data-full="media/w-full-rose.webp"></button><button type="button" aria-pressed="false" aria-label="Amber" style="--k:#a0690e" data-clean="media/w-clean-amber.webp" data-full="media/w-full-amber.webp"></button><button type="button" aria-pressed="false" aria-label="Black" style="--k:#2a251f" data-clean="media/w-clean-black.webp" data-full="media/w-full-black.webp"></button></div>
+</div></section>
+
 <section style="padding-top:0"><div class="w two">
   <div class="c" style="--k:var(--blue)"><div class="pic"><img src="media/clean-duo.jpg" width="1902" height="1338" loading="lazy" alt="Do. on an open iPhone Duo: four lists side by side."></div><div><h3>Made for iPhone Duo too</h3><p>Closed, one list. Open, all of them side by side.</p></div></div>
   <div class="c" id="tutorial"><div class="pic film"><video controls playsinline preload="none" poster="tutorial/poster-15.jpg" src="tutorial/do-tutorial-15.mp4" aria-label="How to use Do., a two-minute film"></video></div><div><h3>Watch how it works</h3><p>Every main step, in two minutes.</p></div></div>
@@ -211,6 +239,14 @@
   <small>Do. is published by Do Productivity. iPhone and App Store are trademarks of Apple Inc. The pictures show version 1.10, coming soon, with invented tasks and people.</small>
 </div></footer>
 <script>
+  // The widgets: a tap on a colour shows both small widgets in it.
+  (function () {
+    var b = [].slice.call(document.querySelectorAll(".dots button"));
+    b.forEach(function (x) { x.addEventListener("click", function () {
+      b.forEach(function (y) { y.setAttribute("aria-pressed", String(y === x)); });
+      document.getElementById("wc").src = x.dataset.clean; document.getElementById("wf").src = x.dataset.full;
+    }); });
+  })();
   // The examples: a tap (or the arrow keys) changes the picture.
   (function () {
     var t = [].slice.call(document.querySelectorAll(".tabs button")), box = document.getElementById("exp"), pics = box.querySelectorAll("img");
