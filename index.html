@@ -239,6 +239,15 @@
   <small>Do. is published by Do Productivity. iPhone and App Store are trademarks of Apple Inc. The pictures show version 1.10, coming soon, with invented tasks and people.</small>
 </div></footer>
 <script>
+  // Which link brought the visitor (?utm_source=...): only the App Store buttons change, so Apple can count downloads
+  // per place. Nothing is stored and nothing is sent anywhere.
+  (function () {
+    function clean(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, ""); }
+    var q = new URLSearchParams(location.search), src = clean(q.get("utm_source")), extra = clean(q.get("utm_content")); if (!src) return;
+    [].forEach.call(document.querySelectorAll('a[href*="apps.apple.com/app/apple-store/"]'), function (a) {
+      var u = new URL(a.href); u.searchParams.set("ct", (extra ? src + "-" + extra : src).slice(0, 40)); a.href = u.href;
+    });
+  })();
   // The widgets: a tap on a colour shows both small widgets in it.
   (function () {
     var b = [].slice.call(document.querySelectorAll(".dots button"));
