@@ -41,7 +41,7 @@
 <main>
   <header>
     <img src="../apple-touch-icon.png" alt="Do. app icon">
-    <div><h1>Privacy Policy<i>.</i></h1><p>Do. for iPhone, iPhone Duo and the web · Effective 12 November 2026, updated for founding members and for versions 1.1 to 1.3, for 1.7 on 14 December 2026, and for 1.10 on 27 December 2026</p></div>
+    <div><h1>Privacy Policy<i>.</i></h1><p>Do. for iPhone, iPhone Duo and the web · Effective 12 November 2026, updated for founding members and for versions 1.1 to 1.3, for 1.7 on 14 December 2026, for 1.10 on 27 December 2026, and for how Google data is protected on 29 December 2026</p></div>
   </header>
 
   <div class="short"><b>The short version</b>
@@ -103,6 +103,18 @@
   <p><b>Signing in to Google Calendar or Outlook Calendar</b> <span class="when">· iPhone, from version 1.10</span>. You sign in on Google's or Microsoft's own page, so Do. never sees your password. Your iPhone then reads your calendar straight from Google or Microsoft: the names and colours of your calendars, your account's email address, and, for the calendars you switch on, each event's title, time, place, meeting link, notes and whether you declined it. Do. uses this only to show your calendar beside your tasks, on your iPhone and in its widgets. It can only read: it never adds, changes or deletes anything in your calendar.</p>
   <p>The one time anything leaves your iPhone is if you ask for it. If you switch on <b>Show my meetings on my other devices</b>, the title, time, place and calendar name of your meetings are locked on your iPhone with a key only your devices have, so Do. on your computer can show them. Notes are never included, and we cannot open it.</p>
   <p>We never sell your calendar, use it for advertising or use it to train artificial intelligence.</p>
+  <h3 id="google-data-protection">How your Google Calendar data is protected <span class="when">· data protection and security</span></h3>
+  <p>These are the safeguards Do. applies to the Google user data it reads:</p>
+  <ul>
+    <li><b>Read-only, and only two permissions.</b> Do. asks Google for permission to see your list of calendars and to see their events, and nothing else. It cannot add, change or delete anything in your Google account.</li>
+    <li><b>Encrypted on the way.</b> Your iPhone talks to Google directly over an encrypted connection (HTTPS, TLS). Your calendar does not pass through any server of ours.</li>
+    <li><b>Never on our servers.</b> We do not receive, copy or store your Google Calendar data or your Google sign-in. Nobody at Do. and no company working for us can see it.</li>
+    <li><b>A protected sign-in.</b> You sign in on Google's own page, inside Apple's secure sign-in sheet, using the method Google recommends for apps (OAuth 2.0 with PKCE). Do. never sees your password.</li>
+    <li><b>The sign-in is kept in the iPhone Keychain.</b> The token Google gives Do. is stored encrypted in the Keychain, on that iPhone only. It is not included in backups and is not synced to iCloud.</li>
+    <li><b>Events are kept only on your iPhone.</b> The events Do. shows are held in Do.'s own private storage, which other apps cannot open and which your iPhone encrypts when it is protected by a passcode.</li>
+    <li><b>End-to-end encryption if you share them with your other devices.</b> Only if you switch on <b>Show my meetings on my other devices</b>, the title, time, place and calendar name of your meetings are encrypted on your iPhone with AES-256 before they leave it. The key stays on your devices; we never receive it and cannot read the copy.</li>
+    <li><b>Deleted when you sign out.</b> Signing out, or deleting the app, removes the sign-in and the events from your iPhone, and Do. asks Google to cancel the permission.</li>
+  </ul>
   <p><b>To remove it:</b> in Calendars tap Choose, then Sign out. The sign-in and the events are deleted from your iPhone, and Google is told to cancel the permission. You can also cancel it yourself, at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> or <a href="https://account.microsoft.com/">account.microsoft.com</a>.</p>
   <p>Do.'s use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
   <p>Calendars are connected in the iPhone app only. A calendar link you add is also downloaded by your iPhone straight from its address, and the events do not pass through us. Do. on the web connects no calendar of its own: it shows meetings only if you turn on sharing on your iPhone, as described above.</p>
