@@ -99,6 +99,12 @@
   @media (max-width:389px) { .dots { max-width:176px; margin-inline:auto; } }
   @media (max-width:760px) { .wid { grid-template-columns:1fr; max-width:360px; margin-inline:auto; gap:2px; } .wt,.wm { display:none; } }
 
+  .new { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(16px,4vw,44px); margin-top:30px; }
+  .new .ph { width:min(100%,250px); } .new h3 { margin-top:18px; } .new p { color:var(--soft); font-size:16px; margin-top:6px; }
+  .also { color:var(--soft); margin-top:26px; } .also b { color:var(--ink); }
+  @media (max-width:760px) { .new { grid-template-columns:1fr; gap:14px; }
+    .new > div { display:grid; grid-template-columns:120px 1fr; column-gap:18px; align-items:center; text-align:left; } .new .ph { grid-row:1/3; border-width:4px; border-radius:22px; padding:6px 2px 5px; } .new h3 { margin-top:0; align-self:end; } .new p { align-self:start; } }
+
   .two { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
   .two .c { display:flex; flex-direction:column; gap:14px; }
   .two .pic { border-radius:12px; overflow:hidden; border:1px solid var(--rule); aspect-ratio:951/600; background:#efe9db; }
@@ -147,8 +153,8 @@
   <div>
     <h1>Everything you do<i class="d">.</i><br>In one place<i class="d">.</i></h1>
     <p class="sub">Do. is an iPhone app for your to-dos, reminders, calendar and notes, with a card for every part of your life.</p>
-    <div class="row"><a class="btn" href="https://apps.apple.com/app/apple-store/id6834582863?pt=117134584&amp;ct=website&amp;mt=8">Download on the App Store</a><a class="btn line" href="https://do-productivity.github.io/app/">Open on the web</a></div>
-    <p class="tiny">Free to download. No account, no email, no ads.</p>
+    <div class="row"><a class="btn" href="https://apps.apple.com/app/apple-store/id6834582863?pt=117134584&amp;ct=website&amp;mt=8">Download on the App Store</a><a class="btn line" href="https://do-productivity.app/app/">Open on the web</a></div>
+    <p class="tiny">Free to download. No account, no email, no ads.<br>Used Do. on the web before? <a href="https://do-productivity.github.io/app/">Your lists are still here</a>.</p>
   </div>
   <div class="ph"><img src="media/clean-list.jpg" width="786" height="1520" alt="Do. on iPhone: the Personal card on top, and under it the tasks for the next seven days with their times."></div>
 </div></section>
@@ -187,9 +193,19 @@
   </div>
 </div></section>
 
+<section id="new" class="mid"><div class="w">
+  <h2>New in version 1.10<i class="d">.</i></h2>
+  <div class="new">
+    <div><div class="ph"><img src="media/new-2027.jpg" width="786" height="1520" loading="lazy" alt="Start building your 2027: an example list with a goal on its own day, and a button to import a list from somewhere else."></div><h3>Start your 2027</h3><p>Begin with an example, or bring in the list you already wrote. Do. puts each thing on its day.</p></div>
+    <div><div class="ph"><img src="media/new-mydo.jpg" width="786" height="1520" loading="lazy" alt="My Do.: tasks and meetings of the day in one list, with My Week and My Year beside it."></div><h3>My day, my week, my year</h3><p>Tasks and meetings together, in the order they happen.</p></div>
+    <div><div class="ph"><img src="media/new-year.jpg" width="786" height="1520" loading="lazy" alt="My 2027: four of nine done, the twelve months, and what is next."></div><h3>See how far you are</h3><p>Every plan in its month. Share your progress if you like.</p></div>
+  </div>
+  <p class="also"><b>Also new:</b> sign in to Google Calendar or Outlook, link your computer with a QR code, and choose the text size.</p>
+</div></section>
+
 <section id="widgets" class="mid"><div class="w">
   <h2>Your day, without opening the app<i class="d">.</i></h2>
-  <p class="sub">Widgets for your home screen and lock screen. Tick a task off or tap a day, right there. New in version 1.10, coming soon.</p>
+  <p class="sub">Widgets for your home screen and lock screen. Tick a task off or tap a day, right there. New in version 1.10.</p>
   <div class="wid">
     <img src="media/w-day.webp" width="768" height="804" loading="lazy" alt="The day widget: the week on top, then meetings and tasks in order, from a design review with Sam at 11:30 to milk, eggs and bread at 18:00.">
     <div class="wmid">
@@ -229,14 +245,14 @@
 </div></section>
 
 <section class="end"><div class="w">
-  <div><h2>Start with one list<i class="d">.</i></h2><div class="row"><a class="btn" href="https://apps.apple.com/app/apple-store/id6834582863?pt=117134584&amp;ct=website&amp;mt=8">Download on the App Store</a><a class="btn line" href="https://do-productivity.github.io/app/">Open on the web</a></div></div>
+  <div><h2>Start with one list<i class="d">.</i></h2><div class="row"><a class="btn" href="https://apps.apple.com/app/apple-store/id6834582863?pt=117134584&amp;ct=website&amp;mt=8">Download on the App Store</a><a class="btn line" href="https://do-productivity.app/app/">Open on the web</a></div></div>
   <div class="scan"><svg role="img" aria-label="QR code that opens Do. on the App Store"><use href="#qr"/></svg><span>On a computer? Point your iPhone camera here to get Do.</span></div>
 </div></section>
 </main>
 
 <footer><div class="w">
-  <nav aria-label="Footer"><a href="https://do-productivity.github.io/app/">Web app</a><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="mailto:hello.doproductivity@gmail.com">hello.doproductivity@gmail.com</a></nav>
-  <small>Do. is published by Do Productivity. iPhone and App Store are trademarks of Apple Inc. The pictures show version 1.10, coming soon, with invented tasks and people.</small>
+  <nav aria-label="Footer"><a href="https://do-productivity.app/app/">Web app</a><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="mailto:hello.doproductivity@gmail.com">hello.doproductivity@gmail.com</a></nav>
+  <small>Do. is published by Do Productivity. iPhone and App Store are trademarks of Apple Inc. The pictures show version 1.10, with invented tasks and people.</small>
 </div></footer>
 <script>
   // Which link brought the visitor (?utm_source=...): only the App Store buttons change, so Apple can count downloads
