@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Do. Your to-dos, calendar and notes in one app</title>
-<meta name="description" content="Do. keeps your to-dos, reminders, calendar and notes in one clean iPhone app, with a card for every part of your life. No account. Private by design.">
+<meta name="description" content="Do. keeps your to-dos, reminders, calendar and notes in one clean iPhone app, with a card for every part of your life. Private by design.">
 <meta name="theme-color" content="#f7f3e9">
 <meta name="color-scheme" content="light">
 <meta name="apple-itunes-app" content="app-id=6834582863">
@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://do-productivity.app/">
 <meta property="og:title" content="Do. Your to-dos, calendar and notes in one app">
-<meta property="og:description" content="A card for every part of your life. No account. Private by design.">
+<meta property="og:description" content="A card for every part of your life. Private by design.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://do-productivity.app/">
 <meta property="og:image" content="https://do-productivity.app/media/share.jpg">
@@ -105,6 +105,8 @@
   @media (max-width:760px) { .new { grid-template-columns:1fr; gap:14px; }
     .new > div { display:grid; grid-template-columns:120px 1fr; column-gap:18px; align-items:center; text-align:left; } .new .ph { grid-row:1/3; border-width:4px; border-radius:22px; padding:6px 2px 5px; } .new h3 { margin-top:0; align-self:end; } .new p { align-self:start; } }
 
+  .web { display:grid; grid-template-columns:1.5fr 1fr; gap:clamp(18px,4vw,40px); align-items:center; margin-top:36px; text-align:left; } .web img { display:block; width:100%; height:auto; border-radius:12px; } .web p { color:var(--soft); margin-top:8px; }
+  @media (max-width:760px) { .web { grid-template-columns:1fr; } }
   .two { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
   .two .c { display:flex; flex-direction:column; gap:14px; }
   .two .pic { border-radius:12px; overflow:hidden; border:1px solid var(--rule); aspect-ratio:951/600; background:#efe9db; }
@@ -154,9 +156,9 @@
     <h1>Everything you do<i class="d">.</i><br>In one place<i class="d">.</i></h1>
     <p class="sub">Do. is an iPhone app for your to-dos, reminders, calendar and notes, with a card for every part of your life.</p>
     <div class="row"><a class="btn" href="https://apps.apple.com/app/apple-store/id6834582863?pt=117134584&amp;ct=website&amp;mt=8">Download on the App Store</a><a class="btn line" href="https://do-productivity.app/app/">Open on the web</a></div>
-    <p class="tiny">Free to download. No account, no email, no ads.<br>Used Do. on the web before? <a href="https://do-productivity.github.io/app/">Your lists are still here</a>.</p>
+    <p class="tiny">Free to download, with no ads.<br>Used Do. on the web before? <a href="https://do-productivity.github.io/app/">Your lists are still here</a>.</p>
   </div>
-  <div class="ph"><img src="media/clean-list.jpg" width="786" height="1520" alt="Do. on iPhone: the Personal card on top, and under it the tasks for the next seven days with their times."></div>
+  <div class="ph"><img src="media/new-year.jpg" width="786" height="1520" alt="My 2027 in Do.: four of nine done, the twelve months, and what is next."></div>
 </div></section>
 
 <section id="features" class="mid"><div class="w">
@@ -198,9 +200,10 @@
   <div class="new">
     <div><div class="ph"><img src="media/new-2027.jpg" width="786" height="1520" loading="lazy" alt="Start building your 2027: an example list with a goal on its own day, and a button to import a list from somewhere else."></div><h3>Start your 2027</h3><p>Begin with an example, or bring in the list you already wrote. Do. puts each thing on its day.</p></div>
     <div><div class="ph"><img src="media/new-mydo.jpg" width="786" height="1520" loading="lazy" alt="My Do.: tasks and meetings of the day in one list, with My Week and My Year beside it."></div><h3>My day, my week, my year</h3><p>Tasks and meetings together, in the order they happen.</p></div>
-    <div><div class="ph"><img src="media/new-year.jpg" width="786" height="1520" loading="lazy" alt="My 2027: four of nine done, the twelve months, and what is next."></div><h3>See how far you are</h3><p>Every plan in its month. Share your progress if you like.</p></div>
+<div><div class="ph"><img src="media/new-share.jpg" width="786" height="1520" loading="lazy" alt="The Personal list shared with three people: each task says who it is for."></div><h3>Share it with your people</h3><p>Family, friends or colleagues. Give each task to someone, and see when it is done.</p></div>
   </div>
-  <p class="also"><b>Also new:</b> sign in to Google Calendar or Outlook, link your computer with a QR code, and choose the text size.</p>
+  <div class="c web" id="web" style="--k:var(--blue)"><div class="pic"><img src="media/new-web.jpg" width="1800" height="1150" loading="lazy" alt="The same lists on a laptop and on an iPhone, with the 2027 plan among them."></div><div><h3>On your computer too</h3><p>Open Do. on the web and scan one code with your iPhone. Your lists are there, shared ones too, and stay the same on both.</p><p><a href="https://do-productivity.app/app/">Open Do. on the web</a></p></div></div>
+  <p class="also"><b>Also new:</b> sign in to Google Calendar or Outlook, be reminded 15 or 30 minutes before, and choose the text size.</p>
 </div></section>
 
 <section id="widgets" class="mid"><div class="w">
@@ -220,7 +223,7 @@
 
 <section style="padding-top:0"><div class="w two">
   <div class="c" style="--k:var(--blue)"><div class="pic"><img src="media/clean-duo.jpg" width="1902" height="1338" loading="lazy" alt="Do. on an open iPhone Duo: four lists side by side."></div><div><h3>Made for iPhone Duo too</h3><p>Closed, one list. Open, all of them side by side.</p></div></div>
-  <div class="c" id="tutorial"><div class="pic film"><video controls playsinline preload="none" poster="tutorial/poster-15.jpg" src="tutorial/do-tutorial-15.mp4" aria-label="How to use Do., a two-minute film"></video></div><div><h3>Watch how it works</h3><p>Every main step, in two minutes.</p></div></div>
+  <div class="c" id="tutorial"><div class="pic film"><video controls playsinline preload="none" poster="tutorial/poster-110.jpg" src="tutorial/do-film-110.mp4" aria-label="How to use Do., a two-minute film"></video></div><div><h3>Watch how it works</h3><p>Everything new, in two minutes.</p></div></div>
 </div></section>
 
 <section id="prices"><div class="w">
